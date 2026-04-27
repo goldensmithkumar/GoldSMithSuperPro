@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Glow Layer 3 (Far) -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="18dp" />
+            <solid android:color="#26FBBF24" /> <!-- 15% Amber Glow (Stronger) -->
+        </shape>
+    </item>
+    <!-- Glow Layer 2 (Mid) -->
+    <item android:top="2dp" android:bottom="2dp" android:left="2dp" android:right="2dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="17dp" />
+            <solid android:color="#4DFBBF24" /> <!-- 30% Amber Glow (Stronger) -->
+        </shape>
+    </item>
+    <!-- Main Background -->
+    <item android:top="4dp" android:bottom="4dp" android:left="4dp" android:right="4dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="16dp" />
+            <solid android:color="#422006" /> <!-- Dark Golden Brown -->
+            <stroke
+                android:width="2dp"
+                android:color="@color/amber_400" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,26 @@
+# Privacy Policy for GoldSmith SuperPro
+
+**Effective Date:** April 17, 2026
+
+AlloyMaster ("we," "our," or "us") respects your privacy. This Privacy Policy explains how we collect and use your information when you use the GoldSmith SuperPro mobile application (the "App").
+
+### 1. Information Collection And Use
+**GoldSmith SuperPro operates entirely offline.** The App performs all mathematical calculations locally on your device.
+- We **do not** collect any personally identifiable information. 
+- We **do not** require you to create an account.
+- We **do not** collect, store, or transmit your calculation data, usage metrics, or location data to our servers or third-party entities.
+
+### 2. Advertising and Analytics
+The App is provided as a premium utility and does not contain targeted advertising or third-party analytics trackers that collect data about your device.
+
+### 3. App Permissions
+The App does not require sensitive permissions (such as Contacts, Camera, Location, or Microphone) to function.
+
+### 4. Children's Privacy
+Because we do not collect any personal data, we do not knowingly collect personal identifiable information from children under 13.
+
+### 5. Changes to This Privacy Policy
+We may update our Privacy Policy occasionally. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy Policy periodically for any changes.
+
+### 6. Contact Us
+If you have any questions about this Privacy Policy, please contact us at: [Insert Your Email Address Here]

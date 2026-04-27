@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_field_premium"
+    android:clipChildren="true"
+    android:clipToPadding="true"
+    android:padding="0dp">
+
+    <!-- Label: top-center, bold - Title Bar style -->
+    <LinearLayout
+        android:id="@+id/headerContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@drawable/bg_label_title_bar"
+        android:paddingTop="3dp"
+        android:paddingBottom="2dp"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/iconLock"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:src="@android:drawable/ic_lock_lock"
+            app:tint="@color/red_500"
+            android:visibility="gone"
+            tools:visibility="visible"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/textLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="BASE CARAT"
+            android:textStyle="bold"
+            android:textSize="9sp"
+            android:textColor="#E5C76B"
+            android:includeFontPadding="false"
+            android:textAllCaps="true"
+            android:letterSpacing="0.12" />
+
+    </LinearLayout>
+
+    <!-- Gold Separator Line below Label -->
+    <View
+        android:id="@+id/labelSeparator"
+        android:layout_width="0dp"
+        android:layout_height="1.5dp"
+        android:background="@drawable/divider_gold_gradient"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerContainer"
+        android:layout_marginStart="0dp"
+        android:layout_marginEnd="0dp" />
+
+    <!-- Value + Suffix: right-aligned at bottom of card (carat: center-aligned via Java) -->
+    <LinearLayout
+        android:id="@+id/valueContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="horizontal"
+        android:gravity="end|bottom"
+        android:paddingStart="6dp"
+        android:paddingEnd="10dp"
+        android:paddingBottom="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/labelSeparator">
+
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/textValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="99.99"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#F0F4F8"
+                android:includeFontPadding="false"
+                android:maxLines="1" />
+
+            <LinearLayout
+                android:id="@+id/flipContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/textSuffix"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:text="%"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="#C5A059"
+            android:layout_marginStart="3dp"
+            android:layout_marginBottom="4dp"
+            android:includeFontPadding="false" />
+
+    </LinearLayout>
+
+    <!-- Shimmer overlay — on top of everything, elevation ensures it draws last -->
+    <View
+        android:id="@+id/shimmerOverlay"
+        android:layout_width="200dp"
+        android:layout_height="0dp"
+        android:background="@drawable/shimmer_gradient"
+        android:translationX="-400dp"
+        android:rotation="15"
+        android:alpha="0"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:elevation="10dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,337 @@
+<resources>
+    <string name="app_name">GoldSmith SuperPro</string>
+    <string name="alloy_master_pro">GOLDSMITH SUPERPRO</string>
+    <string name="metallurgy_precision">Dual-Level Precision Engine</string>
+    <string name="base_carat">Base Carat</string>
+    <string name="base_weight">Base Weight</string>
+    <string name="alloy_carat">Alloy Carat</string>
+    <string name="alloy_weight">Alloy Weight</string>
+    <string name="goal_carat">Goal Carat</string>
+    <string name="goal_weight">Goal Weight</string>
+    
+    <string name="enriching_mode">ENRICHING MODE</string>
+    <string name="diluting_mode">DILUTING MODE</string>
+    <string name="entry_required">ENTRY REQUIRED</string>
+    <string name="swipe_reset">Swipe to Reset Field</string>
+    <string name="alloy_locked">Alloy auto-locked to 0.00%</string>
+
+    <!-- Status Bar Contextual Tips -->
+    <string name="tip_base_weight_en">Enter weight of base gold.</string>
+    <string name="tip_base_karat_en">Enter purity of base gold.</string>
+    <string name="tip_alloy_karat_en">Enter purity of alloy to add.</string>
+    <string name="tip_goal_karat_en">Enter your desired purity.</string>
+    <string name="tip_double_tap_en">Double tap to clear field.</string>
+    <string name="tip_default_en">Tap any field to begin.</string>
+    <string name="tip_empty_en">Field is empty</string>
+    <string name="tip_total_weight_en">Type target weight</string>
+    <string name="tip_alloy_weight_en">Type alloy weight</string>
+    <string name="tip_alloy_carat_exclusive_en">This field is used only for Low Carat to High Carat conversion</string>
+    <string name="tip_decimal_en">Complete the decimal value</string>
+    <string name="tip_invalid_en">Invalid number</string>
+    <string name="tip_entry_required_en">Entry required in locked field</string>
+    <string name="tip_alloy_locked_en">Alloy locked for this calculation</string>
+    <string name="tip_cannot_clear_disabled_en">Cannot clear disabled field</string>
+
+    <string name="tip_base_weight_ta">தங்கத்தின் எடையை உள்ளிடவும்.</string>
+    <string name="tip_base_karat_ta">தங்கத்தின் தரத்தை உள்ளிடவும்.</string>
+    <string name="tip_alloy_karat_ta">சேர்க்க வேண்டிய உலோகத் தரத்தை உள்ளிடவும்.</string>
+    <string name="tip_goal_karat_ta">உங்களின் இலக்கு தரத்தை உள்ளிடவும்.</string>
+    <string name="tip_double_tap_ta">அழிக்க இருமுறை தட்டவும்.</string>
+    <string name="tip_default_ta">தொடங்க ஏதேனும் ஒரு புலத்தை தட்டவும்.</string>
+    <string name="tip_empty_ta">புலம் காலியாக உள்ளது, உள்ளிடவும்</string>
+    <string name="tip_total_weight_ta">இலக்கு எடையை உள்ளிடவும்</string>
+    <string name="tip_alloy_weight_ta">சேர்க்கும் உலோக எடையை உள்ளிடவும்</string>
+    <string name="tip_alloy_carat_exclusive_ta">குறைந்த தரத்திலிருந்து உயர்ந்த தரத்திற்கு மாற்ற மட்டுமே இது பயன்படுகிறது</string>
+    <string name="tip_decimal_ta">தசம மதிப்பை முழுமையாக்கவும்</string>
+    <string name="tip_invalid_ta">தவறான எண்</string>
+    <string name="tip_entry_required_ta">பூட்டப்பட்ட பெட்டியில் உள்ளீடு தேவை</string>
+    <string name="tip_alloy_locked_ta">இந்த கணக்கீட்டிற்கு உலோகம் பூட்டப்பட்டுள்ளது</string>
+    <string name="tip_cannot_clear_disabled_ta">முடக்கப்பட்ட நிலையில் புலத்தை அழிக்க முடியாது</string>
+
+    <string name="tip_base_weight_hi">आधार सोने का वजन दर्ज करें।</string>
+    <string name="tip_base_karat_hi">आधार सोने की शुद्धता दर्ज करें।</string>
+    <string name="tip_alloy_karat_hi">मिश्र धातु की शुद्धता दर्ज करें।</string>
+    <string name="tip_goal_karat_hi">अपनी लक्षित शुद्धता दर्ज करें।</string>
+    <string name="tip_double_tap_hi">साफ़ करने के लिए दो बार टैप करें।</string>
+    <string name="tip_default_hi">शुरू करने के लिए किसी भी फ़ील्ड को टैप करें।</string>
+    <string name="tip_empty_hi">फ़ील्ड खाली है</string>
+    <string name="tip_total_weight_hi">लक्ष्य वजन टाइप करें</string>
+    <string name="tip_alloy_weight_hi">मिश्र धातु का वजन टाइप करें</string>
+    <string name="tip_alloy_carat_exclusive_hi">यह फ़ील्ड केवल लो कैरेट से हाई कैरेट रूपांतरण के लिए उपयोग की जाती है</string>
+    <string name="tip_cannot_clear_disabled_hi">विकलांग अवस्था में साफ़ नहीं किया जा सकता</string>
+
+    <string name="tip_base_weight_te">బంగారం బరువును నమోదు చేయండి.</string>
+    <string name="tip_base_karat_te">బంగారం స్వచ్ఛతను నమోదు చేయండి.</string>
+    <string name="tip_alloy_karat_te">మిశ్రమ లోహ స్వచ్ఛతను నమోదు చేయండి.</string>
+    <string name="tip_goal_karat_te">మీ లక్ష్య స్వచ్ఛతను నమోదు చేయండి.</string>
+    <string name="tip_double_tap_te">క్లియర్ చేయడానికి రెండుసార్లు నొక్కండి.</string>
+    <string name="tip_default_te">ప్రారంభించడానికి ఏదైనా ఫీల్డ్‌ను నొక్కండి.</string>
+    <string name="tip_empty_te">ఫీల్డ్ ఖాళీగా ఉంది</string>
+    <string name="tip_total_weight_te">లక్ష్య బరువును టైప్ చేయండి</string>
+    <string name="tip_alloy_weight_te">మిశ్రమ లోహ బరువును టైప్ చేయండి</string>
+    <string name="tip_alloy_carat_exclusive_te">ఈ ఫీల్డ్ తక్కువ క్యారెట్ నుండి అధిక క్యారెట్ మార్పిడికి మాత్రమే ఉపయోగించబడుతుంది</string>
+    <string name="tip_cannot_clear_disabled_te">డిసేబుల్ చేసిన స్థితిలో క్లియర్ చేయడం సాధ్యం కాదు</string>
+
+    <string name="tip_base_weight_kn">ಚಿನ್ನದ ತೂಕವನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="tip_base_karat_kn">ಚಿನ್ನದ ಶುದ್ಧತೆಯನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="tip_alloy_karat_kn">ಮಿಶ್ರಲೋಹ ಶುದ್ಧತೆಯನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="tip_goal_karat_kn">ನಿಮ್ಮ ಗುರಿ ಶುದ್ಧತೆಯನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="tip_double_tap_kn">ಅಳಿಸಲು ಎರಡು ಬಾರಿ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="tip_default_kn">ಪ್ರಾರಂಭಿಸಲು ಯಾವುದೇ ಫೀಲ್ಡ್ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="tip_empty_kn">ಜಾಗವು ಖಾಲಿ ಇದೆ</string>
+    <string name="tip_total_weight_kn">ಗುರಿ ತೂಕವನ್ನು ಟೈಪ್ ಮಾಡಿ</string>
+    <string name="tip_alloy_weight_kn">ಮಿಶ್ರಲೋಹದ ತೂಕವನ್ನು ಟೈಪ್ ಮಾಡಿ</string>
+    <string name="tip_alloy_carat_exclusive_kn">ಈ ಜಾಗವು ಕಡಿಮೆ ಕ್ಯಾರೆಟ್‌ನಿಂದ ಹೆಚ್ಚಿನ ಕ್ಯಾರೆಟ್‌ಗೆ ಬದಲಾಯಿಸಲು ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ</string>
+    <string name="tip_cannot_clear_disabled_kn">ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿದ ಸ್ಥಿತಿಯಲ್ಲಿ ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ</string>
+
+    <!-- Malayalam Support -->
+    <string name="tip_base_weight_ml">ബേസ് ഗോൾഡിന്റെ ഭാരം നൽകുക.</string>
+    <string name="tip_base_karat_ml">ബേസ് ഗോൾഡിന്റെ ശുദ്ധി നൽകുക.</string>
+    <string name="tip_alloy_karat_ml">ചേർക്കേണ്ട അലോയ് ശുദ്ധി നൽകുക.</string>
+    <string name="tip_goal_karat_ml">ലക്ഷ്യമിടുന്ന ശുദ്ധി നൽകുക.</string>
+    <string name="tip_double_tap_ml">ഫീൽഡ് ക്ലിയർ ചെയ്യാൻ രണ്ട് തവണ ടാപ്പ് ചെയ്യുക.</string>
+    <string name="tip_default_ml">തുടങ്ങാൻ ഏതെങ്കിലും ഫീൽഡിൽ ടാപ്പ് ചെയ്യുക.</string>
+    <string name="tip_empty_ml">ഫീൽഡ് ശൂന്യമാണ്</string>
+    <string name="tip_total_weight_ml">ലക്ഷ്യ ഭാരം നൽകുക</string>
+    <string name="tip_alloy_weight_ml">അലോയ് ഭാരം നൽകുക</string>
+    <string name="tip_alloy_carat_exclusive_ml">കുറഞ്ഞ കാരറ്റിൽ നിന്ന് ഉയർന്ന കാരറ്റിലേക്ക് മാറ്റാൻ മാത്രം ഈ ഫീൽഡ് ഉപയോഗിക്കുന്നു</string>
+    <string name="tip_cannot_clear_disabled_ml">ഡിസേബിൾ ചെയ്ത അവസ്ഥയിൽ ക്ലിയർ ചെയ്യാൻ കഴിയില്ല</string>
+    <string name="tip_decimal_ml">ദശാംശ മൂല്യം പൂർത്തിയാക്കുക</string>
+    <string name="tip_invalid_ml">തെറ്റായ നമ്പർ</string>
+    <string name="tip_entry_required_ml">ലോക്ക് ചെയ്ത ഫീൽഡിൽ എൻട്രി ആവശ്യമാണ്</string>
+    <string name="tip_alloy_locked_ml">ഈ കണക്കുകൂട്ടലിനായി അലോയ് ലോക്ക് ചെയ്തിരിക്കുന്നു</string>
+    
+    <string name="about_name">Muthu Kumar</string>
+    <string name="about_role">Expert Software Consultant</string>
+    <string name="about_email">goldensmith.kumar@gmail.com</string>
+    <string name="about_desc">Precision Craftsmanship in Digital Gold Metallurgy Systems.</string>
+    <string name="close_profile">Close Profile</string>
+    <string name="help_title">GOLDSmith PRO GUIDE</string>
+    
+    <!-- English -->
+    <string name="help_purpose_title_en">Purpose of App</string>
+    <string name="help_purpose_text_en">Professional alloy calculation for goldsmiths to determine exact mixtures of gold and alloying metals with workshop-grade precision. It is useful to make jewels hallmark standards.</string>
+    <string name="help_step1_title_en">Base Material</string>
+    <string name="help_step1_text_en">Enter Base Gold weight and its purity (Carat/%)</string>
+    <string name="help_step2_title_en">Set Target</string>
+    <string name="help_step2_text_en">Define your Goal Purity (e.g., 22K or 91.66%)</string>
+    <string name="help_step3_title_en">Auto-Calculate</string>
+    <string name="help_step3_text_en">The system determines required Alloy weight instantly</string>
+    <string name="help_tip1_en">💡 Tip: Double-tap delete key to clear any field.</string>
+    <string name="help_tip2_en">💡 Tip: Switch G/OZ for international standards.</string>
+    <string name="help_feature_title_en">Smart Features</string>
+    <string name="help_feat_precision_en">✨ Precision: 3-decimal accuracy for exact weight measurement.</string>
+    <string name="help_feat_sync_en">✨ Instant Sync: Results update as you type for maximum speed.</string>
+    <string name="help_feat_privacy_en">✨ Privacy: Offline calculations with zero data storage.</string>
+    <string name="help_pro_note_en">Professional Grade Precision</string>
+
+    <!-- Tamil -->
+    <string name="help_purpose_title_ta">செயலியின் நோக்கம்</string>
+    <string name="help_purpose_text_ta">பொற்கொல்லர்கள் சரியான தங்கம் மற்றும் உலோக கலவைகளை கண்டறிய தொழில்முறை கணக்கீடு முறை. இது ஆபரணங்களை ஹால்மார்க் தரநிலைகளுக்கு ஏற்ப உருவாக்க பயனுள்ளதாக இருக்கும்.</string>
+    <string name="help_step1_title_ta">அடிப்படை மெட்டீரியல்</string>
+    <string name="help_step1_text_ta">அடிப்படை தங்கத்தின் எடை மற்றும் தரத்தை (Carat/%) உள்ளிடவும்</string>
+    <string name="help_step2_title_ta">இலக்கை தீர்மானிக்கவும்</string>
+    <string name="help_step2_text_ta">உங்களின் இலக்கு தரத்தை (எ.கா. 22K அல்லது 91.66%) தீர்மானிக்கவும்</string>
+    <string name="help_step3_title_ta">தானியங்கி கணக்கீடு</string>
+    <string name="help_step3_text_ta">தேவையான கலவை எடை உடனடியாக கணக்கிடப்படும்</string>
+    <string name="help_tip1_ta">💡 குறிப்பு: எந்தவொரு புலத்தையும் அழிக்க டெலீட் கீயை இருமுறை தட்டவும்.</string>
+    <string name="help_tip2_ta">💡 குறிப்பு: சர்வதேச தரத்திற்கு G/OZ மாற்றவும்.</string>
+    <string name="help_feature_title_ta">சிறப்பு அம்சங்கள்</string>
+    <string name="help_feat_precision_ta">✨ துல்லியம்: 3-தசம புள்ளி துல்லியம் சரியான எடையைக் கணக்கிட.</string>
+    <string name="help_feat_sync_ta">✨ உடனடி கணக்கீடு: நீங்கள் டைப் செய்யும் உடனே முடிவுகள் மாறும்.</string>
+    <string name="help_feat_privacy_ta">✨ தனியுரிமை: தரவு சேமிக்கப்படாது, உங்கள் கணக்கீடுகள் ரகசியமாக இருக்கும்.</string>
+    <string name="help_pro_note_ta">தொழில்முறை நிலை துல்லியம்</string>
+
+    <!-- Hindi -->
+    <string name="help_purpose_title_hi">ऐप का उद्देश्य</string>
+    <string name="help_purpose_text_hi">सुनारों के लिए सोने और मिश्र धातु के सटीक मिश्रण को निर्धारित करने के लिए पेशेवर गणना। यह गहनों को हॉलमार्क मानकों के अनुरूप बनाने में उपयोगी है।</string>
+    <string name="help_step1_title_hi">आधार सामग्री</string>
+    <string name="help_step1_text_hi">आधार सोने का वजन और उसकी शुद्धता (Carat/%) दर्ज करें</string>
+    <string name="help_step2_title_hi">लक्ष्य निर्धारित करें</string>
+    <string name="help_step2_text_hi">अपनी लक्ष्य शुद्धता (जैसे, 22K या 91.66%) निर्धारित करें</string>
+    <string name="help_step3_title_hi">ऑटो-कैलकुलेट</string>
+    <string name="help_step3_text_hi">प्रणाली तुरंत आवश्यक मिश्र धातु वजन निर्धारित करती है</string>
+    <string name="help_tip1_hi">💡 टिप: किसी भी फ़ील्ड को साफ़ करने के लिए डिलीट की को दो बार टैप करें।</string>
+    <string name="help_tip2_hi">💡 टिप: अंतर्राष्ट्रीय मानकों के लिए G/OZ बदलें।</string>
+    <string name="help_feature_title_hi">स्मार्ट विशेषताएं</string>
+    <string name="help_feat_precision_hi">✨ सटीकता: सटीक वजन मापने के लिए 3-डेसिमल शुद्धता।</string>
+    <string name="help_feat_sync_hi">✨ त्वरित सिंक: टाइप करते ही परिणाम अपडेट हो जाते हैं।</string>
+    <string name="help_feat_privacy_hi">✨ गोपनीयता: कोई डेटा स्टोर नहीं, आपकी गणना पूरी तरह निजी है।</string>
+    <string name="help_pro_note_hi">पेशेवर स्तर की सटीकता</string>
+
+    <!-- Telugu -->
+    <string name="help_purpose_title_te">యాప్ యొక్క ఉద్దేశ్యం</string>
+    <string name="help_purpose_text_te">బంగారం మరియు మిశ్రమ లోహాల ఖచ్చితమైన మిశ్రమాలను నిర్ణయించడానికి వృత్తిపరమైన గణన. ఇది ఆభరణాలను హాల్‌మార్క్ ప్రమాణాలకు అనుగుణంగా తయారు చేయడానికి ఉపయోగపడుతుంది.</string>
+    <string name="help_step1_title_te">ఆధార పదార్థం</string>
+    <string name="help_step1_text_te">బంగారం బరువు మరియు దాని స్వచ్ఛతను (Carat/%) నమోదు చేయండి</string>
+    <string name="help_step2_title_te">లక్ష్యాన్ని సెట్ చేయండి</string>
+    <string name="help_step2_text_te">మీ లక్ష్య స్వచ్ఛతను (ఉదా. 22K లేదా 91.66%) నిర్ణయించండి</string>
+    <string name="help_step3_title_te">ఆటో-కాలిక్యులేట్</string>
+    <string name="help_step3_text_te">అవసరమైన మిశ్రమ బరువును సిస్టమ్ తక్షణమే నిర్ణయిస్తుంది</string>
+    <string name="help_tip1_te">💡 చిట్కా: ఏదైనా ఫీల్డ్‌ని క్లియర్ చేయడానికి డిలీట్ కీని రెండుసార్లు నొక్కండి.</string>
+    <string name="help_tip2_te">💡 చిట్కా: అంతర్జాతీయ ప్రమాణాల కోసం G/OZ మార్చండి.</string>
+    <string name="help_feature_title_te">స్మార్ట్ ఫీచర్లు</string>
+    <string name="help_feat_precision_te">✨ ఖచ్చితత్వం: సరైన బరువు కోసం 3-దశంశాల ఖచ్చితత్వం.</string>
+    <string name="help_feat_sync_te">✨ తక్షణ సమకాలీకరణ: టైప్ చేసేటప్పుడు ఫలితాలు వెంటనే మారుతాయి.</string>
+    <string name="help_feat_privacy_te">✨ గోప్యత: డేటా నిల్వ ఉండదు, మీ లెక్కలు రహస్యంగా ఉంటాయి.</string>
+    <string name="help_pro_note_te">ప్రొఫెషనల్ గ్రేడ్ ఖచ్చితత్వం</string>
+
+    <!-- Kannada -->
+    <string name="help_purpose_title_kn">ಅಪ್ಲಿಕೇಶನ್ ಉದ್ದೇಶ</string>
+    <string name="help_purpose_text_kn">ಚಿನ್ನ ಮತ್ತು ಮಿಶ್ರಲೋಹಗಳ ನಿಖರವಾದ ಅನುಪಾತವನ್ನು ನಿರ್ಧರಿಸಲು ವೃತ್ತಿಪರ ಲೆಕ್ಕಾಚಾರ. ಇದು ಆಭರಣಗಳನ್ನು ಹಾಲ್ಮಾರ್ಕ್ ಮಾನದಂಡಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಮಾಡಲು ಉಪಯುಕ್ತವಾಗಿದೆ.</string>
+    <string name="help_step1_title_kn">ಮೂಲ ವಸ್ತು</string>
+    <string name="help_step1_text_kn">ಚಿನ್ನದ ತೂಕ ಮತ್ತು ಅದರ ಶುದ್ಧತೆಯನ್ನು (Carat/%) ನಮೂದಿಸಿ</string>
+    <string name="help_step2_title_kn">ಗುರಿಯನ್ನು ನಿಗದಿಪಡಿಸಿ</string>
+    <string name="help_step2_text_kn">ನಿಮ್ಮ ಗುರಿ ಶುದ್ಧತೆಯನ್ನು (ಉದಾ. 22K ಅಥವಾ 91.66%) ನಿರ್ಧರಿಸಿ</string>
+    <string name="help_step3_title_kn">ಸ್ವಯಂ ಲೆಕ್ಕಾಚಾರ</string>
+    <string name="help_step3_text_kn">ಅಗತ್ಯವಿರುವ ಮಿಶ್ರಲೋಹದ ತೂಕವನ್ನು ಸಿಸ್ಟಮ್ ತಕ್ಷಣವೇ ನಿರ್ಧರಿಸುತ್ತದೆ</string>
+    <string name="help_tip1_kn">💡 ಸುಳಿವು: ಯಾವುದೇ ಫೀಲ್ಡ್ ಅಳಿಸಲು ಡಿಲೀಟ್ ಕೀಯನ್ನು ಎರಡು ಬಾರಿ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="help_tip2_kn">💡 ಸುಳಿವು: ಅಂತರರಾಷ್ಟ್ರೀಯ ಮಾನದಂಡಗಳಿಗಾಗಿ G/OZ ಸ್ವಿಚ್ ಮಾಡಿ.</string>
+    <string name="help_feature_title_kn">ಸ್ಮಾರ್ಟ್ ವೈಶಿಷ್ಟ್ಯಗಳು</string>
+    <string name="help_feat_precision_kn">✨ ನಿಖರತೆ: ನಿಖರವಾದ ತೂಕಕ್ಕಾಗಿ 3-ದಶಮಾಂಶ ನಿಖರತೆ.</string>
+    <string name="help_feat_sync_kn">✨ ತ್ವರಿತ ಅಪ್‌ಡೇಟ್: ನೀವು ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಂತೆ ಫಲಿತಾಂಶಗಳು ಅಪ್‌ಡೇಟ್ ಆಗುತ್ತವೆ.</string>
+    <string name="help_feat_privacy_kn">✨ ಗೌಪ್ಯತೆ: ಡೇಟಾ ಸಂಗ್ರಹಣೆಯಿಲ್ಲ, ನಿಮ್ಮ ಲೆಕ್ಕಾಚಾರಗಳು ರಹಸ್ಯವಾಗಿರುತ್ತವೆ.</string>
+    <string name="help_pro_note_kn">ವೃತ್ತಿಪರ ದರ್ಜೆಯ ನಿಖರತೆ</string>
+
+    <!-- Malayalam Support -->
+    <string name="help_purpose_title_ml">ആപ്പിന്റെ ഉദ്ദേശ്യം</string>
+    <string name="help_purpose_text_ml">സ്വർണ്ണപ്പണിക്കാർക്ക് സ്വർണ്ണത്തിന്റെയും അലോയ് ലോഹങ്ങളുടെയും കൃത്യമായ മിശ്രിതങ്ങൾ നിർണ്ണയിക്കുന്നതിനുള്ള പ്രൊഫഷണൽ കണക്കുകൂട്ടൽ. ആഭരണങ്ങൾ ഹാൾമാർക്ക് നിലവാരത്തിൽ നിർമ്മിക്കാൻ ഇത് സഹായകമാണ്.</string>
+    <string name="help_step1_title_ml">അടിസ്ഥാന മെറ്റീരിയൽ</string>
+    <string name="help_step1_text_ml">അടിസ്ഥാന സ്വർണ്ണത്തിന്റെ ഭാരവും അതിന്റെ ശുദ്ധിയും (Carat/%) നൽകുക</string>
+    <string name="help_step2_title_ml">ലക്ഷ്യം നിശ്ചയിക്കുക</string>
+    <string name="help_step2_text_ml">നിങ്ങളുടെ ലക്ഷ്യ ശുദ്ധി (ഉദാ. 22K അല്ലെങ്കിൽ 91.66%) നിശ്ചയിക്കുക</string>
+    <string name="help_step3_title_ml">ഓട്ടോ-കണക്കുകൂട്ടൽ</string>
+    <string name="help_step3_text_ml">ആവശ്യമായ അലോയ് ഭാരം സിസ്റ്റം തൽക്ഷണം നിർണ്ണയിക്കുന്നു</string>
+    <string name="help_tip1_ml">💡 ടിപ്പ്: ഏതെങ്കിലും ഫീൽഡ് ക്ലിയർ ചെയ്യാൻ ഡിലീറ്റ് കീയിൽ രണ്ടുതവണ ടാപ്പ് ചെയ്യുക.</string>
+    <string name="help_tip2_ml">💡 ടിപ്പ്: അന്താരാഷ്ട്ര നിലവാരങ്ങൾക്കായി G/OZ മാറ്റുക.</string>
+    <string name="help_feature_title_ml">സ്മാർട്ട് ഫീച്ചറുകൾ</string>
+    <string name="help_feat_precision_ml">✨ കൃത്യത: കൃത്യമായ ഭാരം അളക്കുന്നതിന് 3-ദശാംശ കൃത്യത.</string>
+    <string name="help_feat_sync_ml">✨ തൽക്ഷണ സമന്വയം: നിങ്ങൾ ടൈപ്പ് ചെയ്യുമ്പോൾ തന്നെ ഫലങ്ങൾ അപ്‌ഡേറ്റ് ആകുന്നു.</string>
+    <string name="help_feat_privacy_ml">✨ സ്വകാര്യത: ഡാറ്റ സംഭരണമില്ലാതെ ഓഫ്‌ലൈൻ കണക്കുകൂട്ടലുകൾ.</string>
+    <string name="help_pro_note_ml">പ്രൊഫഷണൽ ഗ്രേഡ് കൃത്യത</string>
+    
+    <!-- New Professional Help Dialog Content -->
+    <string name="help_dialog_title">Help</string>
+    
+    <!-- Section 1: About This App -->
+    <string name="help_about_title_en">About This App</string>
+    <string name="help_about_text_en">This app is designed for professional goldsmiths to calculate gold purity, alloy weight, and carat conversions accurately.\nIt is useful for making gold jewels HallMarking standards.</string>
+    
+    <string name="help_about_title_ta">இந்த பயன்பாடு பற்றி</string>
+    <string name="help_about_text_ta">இந்த பயன்பாடு தொழில்முறை தங்க வேலை செய்பவர்களுக்காக உருவாக்கப்பட்டுள்ளது.\nதங்கத்தின் தூய்மை, Alloy எடை மற்றும் Carat மாற்றங்களை துல்லியமாக கணக்கிட உதவுகிறது.\nஇது ஆபரணங்களை ஹால்மார்க் தரநிலைகளுக்கு ஏற்ப உருவாக்க பயனுள்ளதாக இருக்கும்.</string>
+    
+    <string name="help_about_title_hi">ऐप के बारे में</string>
+    <string name="help_about_text_hi">यह ऐप पेशेवर सुनारों के लिए सोने की शुद्धता, मिश्र धातु के वजन और कैरेट रूपांतरण की सटीक गणना करने के लिए डिज़ाइन किया गया है।\nयह गहनों को हॉलमार्क मानकों के अनुरूप बनाने में उपयोगी है।</string>
+
+    <string name="help_about_title_kn">ಅಪ್ಲಿಕೇಶನ್ ಬಗ್ಗೆ</string>
+    <string name="help_about_text_kn">ಈ ಅಪ್ಲಿಕೇಶನ್ ವೃತ್ತಿಪರ ಚಿನ್ನದ ಕೆಲಸಗಾರರಿಗಾಗಿ ಚಿನ್ನದ ಶುದ್ಧತೆ, ಮಿಶ್ರಲೋಹದ ತೂಕ ಮತ್ತು ಕ್ಯಾರೆಟ್ ಪರಿವರ್ತನೆಗಳನ್ನು ನಿಖರವಾಗಿ ಲೆಕ್ಕಾಚಾರ ಮಾಡಲು ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ.\nಇದು ಆಭರಣಗಳನ್ನು ಹಾಲ್ಮಾರ್ಕ್ ಮಾನದಂಡಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಮಾಡಲು ಉಪಯುಕ್ತವಾಗಿದೆ.</string>
+
+    <string name="help_about_title_te">ఈ యాప్ గురించి</string>
+    <string name="help_about_text_te">ఈ యాప్ వృత్తిపరమైన స్వర్ణకారుల కోసం బంగారు స్వచ్ఛత, మిశ్రమ లోహం బరువు మరియు క్యారెట్ మార్పిడులను ఖచ్చితంగా లెక్కించడానికి రూపొందించబడింది.\nఇది ఆభరణాలను హాల్‌మార్క్ ప్రమాణాలకు అనుగుణంగా తయారు చేయడానికి ఉపయోగపడుతుంది.</string>
+
+    <string name="help_about_title_ml">ഈ ആപ്പിനെക്കുറിച്ച്</string>
+    <string name="help_about_text_ml">സ്വർണ്ണ ശുദ്ധി, അലോയ് ഭാരം, കാരറ്റ് മാറ്റങ്ങൾ എന്നിവ കൃത്യമായി കണക്കാക്കാൻ പ്രൊഫഷണൽ സ്വർണ്ണപ്പണിക്കാർക്കായി ഈ ആപ്പ് രൂപകൽപ്പന ചെയ്തിരിക്കുന്നു.\nആഭരണങ്ങൾ ഹാൾമാർക്ക് നിലവാരത്തിൽ നിർമ്മിക്കാൻ ഇത് സഹായകമാണ്.</string>
+
+    <!-- Section 2: Calculation Modes -->
+    <string name="help_modes_title_en">Calculation Modes</string>
+    <string name="help_modes_text_en">• Pure Gold → Carat: Calculate alloy weight to add to pure gold.\n• Final Weight → Pure Gold: Find pure gold and alloy content from prepared gold.\n• Low Carat → High Carat: Convert lower carat gold to higher carat by adding pure gold.</string>
+    
+    <string name="help_modes_title_ta">கணக்கீட்டு முறைகள்</string>
+    <string name="help_modes_text_ta">• தூய தங்கம் → Carat: தூய தங்கத்தில் சேர்க்க வேண்டிய Alloy அளவை கணக்கிடுகிறது.\n• மொத்த எடை → தூய தங்கம்: தயாரான தங்கத்தில் உள்ள தூய தங்கம் மற்றும் Alloy அளவை கணக்கிடுகிறது.\n• குறைந்த Carat → அதிக Carat: தூய தங்கம் சேர்த்து அதிக Carat ஆக மாற்றுகிறது.</string>
+    
+    <string name="help_modes_title_hi">गणना मोड</string>
+    <string name="help_modes_text_hi">• शुद्ध सोना → कैरेट: शुद्ध सोने में जोड़ने के लिए मिश्र धातु के वजन की गणना करें।\n• कुल वजन → शुद्ध सोना: तैयार सोने से शुद्ध सोना और मिश्र धातु की मात्रा ज्ञात करें।\n• कम कैरेट → उच्च कैरेट: शुद्ध सोना जोड़कर कम कैरेट के सोने को उच्च कैरेट में बदलें।</string>
+
+    <string name="help_modes_title_kn">ಲೆಕ್ಕಾಚಾರದ ವಿಧಾನಗಳು</string>
+    <string name="help_modes_text_kn">• ಶುದ್ಧ ಚಿನ್ನ → ಕ್ಯಾರೆಟ್: ಶುದ್ಧ ಚಿನ್ನಕ್ಕೆ ಸೇರಿಸಬೇಕಾದ ಮಿಶ್ರಲೋಹದ ತೂಕವನ್ನು ಲೆಕ್ಕಹಾಕಿ.\n• ಒಟ್ಟು ತೂಕ → ಶುದ್ಧ ಚಿನ್ನ: ತಯಾರಾದ ಚಿನ್ನದಿಂದ ಶುದ್ಧ ಚಿನ್ನ ಮತ್ತು ಮಿಶ್ರಲೋಹದ ಅಂಶವನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ.\n• ಕಡಿಮೆ ಕ್ಯಾರೆಟ್ → ಹೆಚ್ಚಿನ ಕ್ಯಾರೆಟ್: ಶುದ್ಧ ಚಿನ್ನವನ್ನು ಸೇರಿಸುವ ಮೂಲಕ ಕಡಿಮೆ ಕ್ಯಾರೆಟ್ ಚಿನ್ನವನ್ನು ಹೆಚ್ಚಿನ ಕ್ಯಾರೆಟ್‌ಗೆ ಪರಿವರ್ತಿಸಿ.</string>
+
+    <string name="help_modes_title_te">గణన మోడ్‌లు</string>
+    <string name="help_modes_text_te">• స్వచ్ఛమైన బంగారం → క్యారెట్: స్వచ్ఛమైన బంగారానికి జోడించాల్సిన మిశ్రమ లోహం బరువును లెక్కించండి.\n• మొత్తం బరువు → స్వచ్ఛమైన బంగారం: సిద్ధం చేసిన బంగారం నుండి స్వచ్ఛమైన బంగారం మరియు మిశ్రమ లోహం కంటెంట్‌ను కనుగొనండి.\n• తక్కువ క్యారెట్ → ఎక్కువ క్యారెట్: స్వచ్ఛమైన బంగారాన్ని జోడించడం ద్వారా తక్కువ క్యారెట్ బంగారాన్ని ఎక్కువ క్యారెట్‌కు మార్చండి.</string>
+
+    <string name="help_modes_title_ml">കണക്കുകൂട്ടൽ രീതികൾ</string>
+    <string name="help_modes_text_ml">• ശുദ്ധമായ സ്വർണ്ണം → കാരറ്റ്: ശുദ്ധമായ സ്വർണ്ണത്തിൽ ചേർക്കേണ്ട അലോയ് ഭാരം കണക്കാക്കുക.\n• ആകെ ഭാരം → ശുദ്ധമായ സ്വർണ്ണം: തയ്യാറാക്കിയ സ്വർണ്ണത്തിൽ നിന്ന് ശുദ്ധമായ സ്വർണ്ണത്തിന്റെയും അലോയ് വിഹിതത്തിന്റെയും അളവ് കണ്ടെത്തുക.\n• കുറഞ്ഞ കാരറ്റ് → ഉയർന്ന കാരറ്റ്: ശുദ്ധമായ സ്വർണ്ണം ചേർത്ത് കുറഞ്ഞ കാരറ്റിനെ ഉയർന്ന കാരറ്റിലേക്ക് മാറ്റുക.</string>
+
+    <!-- Section 6: How to Use -->
+    <string name="help_usage_title_en">How to Use</string>
+    <string name="help_usage_text_en">1. Enter base gold weight and purity.\n2. Set your goal purity.\n3. See results instantly.</string>
+    
+    <string name="help_usage_title_ta">எப்படி பயன்படுத்துவது</string>
+    <string name="help_usage_text_ta">1. அடிப்படை தங்கம் எடை மற்றும் தரத்தை உள்ளிடவும்.\n2. இலக்கு தரத்தை அமைக்கவும்.\n3. முடிவுகளை உடனடியாகக் காணவும்.</string>
+    
+    <string name="help_usage_title_hi">कैसे उपयोग करें</string>
+    <string name="help_usage_text_hi">1. आधार सोने का वजन और शुद्धता दर्ज करें।\n2. अपना लक्ष्य शुद्धता निर्धारित करें।\n3. तुरंत परिणाम देखें।</string>
+
+    <string name="help_usage_title_kn">ಬಳಸುವುದು ಹೇಗೆ</string>
+    <string name="help_usage_text_kn">1. ಮೂಲ ಚಿನ್ನದ ತೂಕ ಮತ್ತು ಶುದ್ಧತೆಯನ್ನು ನಮೂದಿಸಿ.\n2. ನಿಮ್ಮ ಗುರಿ ಶುದ್ಧತೆಯನ್ನು ಹೊಂದಿಸಿ.\n3. ಫಲಿತಾಂಶಗಳನ್ನು ತಕ್ಷಣ ನೋಡಿ.</string>
+
+    <string name="help_usage_title_te">ఎలా ఉపయోగించాలి</string>
+    <string name="help_usage_text_te">1. బేస్ బంగారం బరువు మరియు స్వచ్ఛతను నమోదు చేయండి.\n2. మీ లక్ష్యం స్వచ్ఛతను సెట్ చేయండి.\n3. ఫలితాలను తక్షణమే చూడండి.</string>
+
+    <string name="help_usage_title_ml">എങ്ങനെ ഉപയോഗിക്കാം</string>
+    <string name="help_usage_text_ml">1. ബേസ് ഗോൾഡിന്റെ ഭാരവും ശുദ്ധിയും നൽകുക.\n2. നിങ്ങളുടെ ലക്ഷ്യ ശുദ്ധി നിശ്ചയിക്കുക.\n3. ഫലങ്ങൾ തൽക്ഷണം കാണുക.</string>
+
+    <!-- Section 7: Pro Tips -->
+    <string name="help_tips_title_en">Pro Tips</string>
+    <string name="help_tips_text_en">• Live Calculation: Results update as you type.\n• Quick Delete: Double-tap any field to clear it.\n• Unit Switch: Press G button to change the Grams or Ounce calculation.\n• Reset: Press R button to reset all values.</string>
+    
+    <string name="help_tips_title_ta">டிப்ஸ்</string>
+    <string name="help_tips_text_ta">• உடனடி கணக்கீடு: நீங்கள் டைப் செய்யும் போதே முடிவுகள் மாறும்.\n• விரைவாக அழிக்க: எந்த புலத்தையும் அழிக்க அதை இருமுறை தட்டவும்.\n• அலகு மாற்றம்: Grams அல்லது Ounce கணக்கீட்டை மாற்ற G பட்டனை அழுத்தவும்.\n• மீட்டமை: அனைத்து மதிப்புகளையும் மீட்டமைக்க R பட்டனை அழுத்தவும்.</string>
+    
+    <string name="help_tips_title_hi">प्रो टिप्स</string>
+    <string name="help_tips_text_hi">• लाइव गणना: टाइप करते समय परिणाम अपडेट होते हैं।\n• त्वरित हटाना: किसी भी फ़ील्ड को साफ़ करने के लिए उसे दो बार टैप करें।\n• यूनिट स्विच: ग्राम या औंस की गणना बदलने के लिए G बटन दबाएं।\n• रीसेट: सभी मानों को रीसेट करने के लिए R बटन दबाएं।</string>
+
+    <string name="help_tips_title_kn">ಸಲಹೆಗಳು</string>
+    <string name="help_tips_text_kn">• ಲೈವ್ ಲೆಕ್ಕಾಚಾರ: ನೀವು ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಂತೆ ಫಲಿತಾಂಶಗಳು ಅಪ್‌ಡೇಟ್ ಆಗುತ್ತವೆ.\n• ತ್ವರಿತ ಅಳಿಸುವಿಕೆ: ಯಾವುದೇ ಫೀಲ್ಡ್ ಅಳಿಸಲು ಎರಡು ಬಾರಿ ಟ್ಯಾಪ್ ಮಾಡಿ.\n• ಯುನಿಟ್ ಸ್ವಿಚ್: ಗ್ರಾಂ ಅಥವಾ ಔನ್ಸ್ ಲೆಕ್ಕಾಚಾರವನ್ನು ಬದಲಾಯಿಸಲು G ಬಟನ್ ಒತ್ತಿರಿ.\n• ಮರುಹೊಂದಿಸಿ: ಎಲ್ಲಾ ಮೌಲ್ಯಗಳನ್ನು ಮರುಹೊಂದಿಸಲು R ಬಟನ್ ಒತ್ತಿರಿ.</string>
+
+    <string name="help_tips_title_te">చిట్కాలు</string>
+    <string name="help_tips_text_te">• లైవ్ గణన: మీరు టైప్ చేస్తున్నప్పుడు ఫలితాలు వెంటనే మారుతాయి.\n• త్వరగా తొలగించండి: క్లియర్ చేయడానికి ఏదైనా ఫీల్డ్‌ను రెండుసార్లు నొక్కండి.\n• యూనిట్ స్ವಿచ్: గ్రాములు లేదా ఔన్సుల గణనను మార్చడానికి G బటన్‌ను నొక్కండి.\n• రీసెట్: అన్ని విలువలనూ రీసెట్ చేయడానికి R బటన్‌ను నొక్కండి.</string>
+    
+    <string name="help_tips_title_ml">പ്രോ ടിപ്‌സ്</string>
+    <string name="help_tips_text_ml">• ലൈവ് കാൽക്കുലേഷൻ: ടൈപ്പ് ചെയ്യുമ്പോൾ തന്നെ ഫലങ്ങൾ അപ്‌ഡേറ്റ് ആകുന്നു.\n• ക്വിക്ക് ഡിലീറ്റ്: ഏത് ഫീൽഡും ക്ലിയർ ചെയ്യാൻ രണ്ട് തവണ ടാപ്പ് ചെയ്യുക.\n• യൂണിറ്റ് സ്വിച്ച്: ഗ്രാം അല്ലെങ്കിൽ ഔൺസ് കണക്കുകൂട്ടൽ മാറ്റാൻ G ബട്ടൺ അമർത്തുക.\n• റീസെറ്റ്: എല്ലാ മൂല്യങ്ങളും റീസെറ്റ് ചെയ്യാൻ R ബട്ടൺ അമർത്തുക.</string>
+
+    <!-- Section 4: Accuracy Notice -->
+    <string name="help_accuracy_title_en">Accuracy Notice</string>
+    <string name="help_accuracy_text_en">All results are approximate and for reference only.\nVerify calculations before final jewelry production.</string>
+    
+    <string name="help_accuracy_title_ta">துல்லிய அறிவிப்பு</string>
+    <string name="help_accuracy_text_ta">இந்த கணக்கீடுகள் வழிகாட்டுதலுக்காக மட்டுமே.\nஇறுதி நகை தயாரிப்பிற்கு முன் சரிபார்க்கவும்.</string>
+    
+    <string name="help_accuracy_title_hi">सटीकता सूचना</string>
+    <string name="help_accuracy_text_hi">सभी परिणाम अनुमानित हैं और केवल संदर्भ के लिए हैं।\nअंतिम आभूषण उत्पादन से पहले गणनाओं को सत्यापित करें।</string>
+
+    <string name="help_accuracy_title_kn">ನಿಖರತೆಯ ಸೂಚನೆ</string>
+    <string name="help_accuracy_text_kn">ಎಲ್ಲಾ ಫಲಿತಾಂಶಗಳು ಅಂದಾಜು ಮತ್ತು ಉಲ್ಲೇಖಕ್ಕಾಗಿ ಮಾತ್ರ.\nಅಂತಿಮ ಆಭರಣ ತಯಾರಿಕೆಯ ಮೊದಲು ಲೆಕ್ಕಾಚಾರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+
+    <string name="help_accuracy_title_te">ఖచ్చితత్వం నోటీసు</string>
+    <string name="help_accuracy_text_te">అన్ని ఫలితాలు సుమారుగా ఉంటాయి మరియు సూచన కోసం మాత్రమే.\nతుది ఆభరణాల తయారీకి ముందు గణనలను సరిచూసుకోండి.</string>
+
+    <string name="help_accuracy_title_ml">കൃത്യത അറിയിപ്പ്</string>
+    <string name="help_accuracy_text_ml">എല്ലാ ഫലങ്ങളും ഏകദേശമാണ്.\nനിർമ്മാണത്തിന് മുൻപ് കണക്കുകൂട്ടലുകൾ പരിശോധിക്കുക.</string>
+
+    <!-- Section 5: Privacy & Offline -->
+    <string name="help_privacy_title_en">Privacy &amp; Offline</string>
+    <string name="help_privacy_text_en">This app works completely offline.\nNo personal data is collected or shared.</string>
+    
+    <string name="help_privacy_title_ta">தனியுரிமை &amp; Offline</string>
+    <string name="help_privacy_text_ta">இந்த பயன்பாடு முழுவதும் Offline-ல் செயல்படும்.\nபயனர் தகவல்கள் எதுவும் சேகரிக்கப்படுவதில்லை.</string>
+    
+    <string name="help_privacy_title_hi">गोपनीयता और ऑफलाइन</string>
+    <string name="help_privacy_text_hi">यह ऐप पूरी तरह से ऑफलाइन काम करता है।\nकोई भी व्यक्तिगत डेटा एकत्र या साझा नहीं किया जाता है।</string>
+
+    <string name="help_privacy_title_kn">ಗೌಪ್ಯತೆ ಮತ್ತು ಆಫ್‌ಲೈನ್</string>
+    <string name="help_privacy_text_kn">ಈ ಅಪ್ಲಿಕೇಶನ್ ಸಂಪೂರ್ಣವಾಗಿ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.\nಯಾವುದೇ ವೈಯಕ್ತಿಕ ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲಾಗುವುದಿಲ್ಲ ಅಥವಾ ಹಂಚಿಕೊಳ್ಳಲಾಗುವುದಿಲ್ಲ.</string>
+
+    <string name="help_privacy_title_te">గోప్యత మరియు ఆఫ్‌లైన్</string>
+    <string name="help_privacy_text_te">ఈ యాప్ పూర్తిగా ఆఫ్‌లైన్‌లో పనిచేస్తుంది.\nవ్యక్తిగత డేటా ఏదీ సేకరించబడదు లేదా భాగస్వామ్యం చేయబడదు.</string>
+    
+    <string name="help_privacy_title_ml">സ്വകാര്യത &amp; ഓഫ്‌ലൈൻ</string>
+    <string name="help_privacy_text_ml">ഈ ആപ്പ് പൂർണ്ണമായും ഓഫ്‌ലൈനായി പ്രവർത്തിക്കുന്നു.\nവിവരങ്ങൾ ശേഖരിക്കപ്പെടില്ല.</string>
+
+    <!-- Footer -->
+    <string name="help_footer">Version 1.0\nDesigned for professional goldsmiths</string>
+    
+    <string name="btn_close_help">OK</string>
+    <string name="btn_help">Help</string>
+    <string name="btn_about">About</string>
+    <string name="btn_got_it">Got it</string>
+</resources>

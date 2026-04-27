@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Premium Metallic Theme -->
+    <color name="premium_bg_dark">#060B18</color>
+    <color name="premium_bg_surface">#0A1428</color>
+    <color name="premium_gold_primary">#D4AF37</color>
+    <color name="premium_gold_bright">#F9E4B7</color>
+    <color name="premium_gold_dark">#996515</color>
+    <color name="premium_copper">#B87333</color>
+    <color name="premium_copper_light">#E29E6D</color>
+    <color name="premium_glow">#40D4AF37</color>
+    <color name="premium_glow_active">#80D4AF37</color>
+    <color name="premium_text_main">#F0F4F8</color>
+    <color name="premium_text_gold">#C5A059</color>
+    
+    <!-- Original Palette (Retained for compatibility) -->
+    <color name="slate_950">#020617</color>
+    <color name="slate_900">#0f172a</color>
+    <color name="slate_800">#1e293b</color>
+    <color name="slate_700">#334155</color>
+    <color name="slate_600">#475569</color>
+    <color name="slate_500">#64748b</color>
+    <color name="slate_400">#94a3b8</color>
+    <color name="slate_300">#cbd5e1</color>
+    <color name="slate_200">#e2e8f0</color>
+    
+    <color name="amber_600">#d97706</color>
+    <color name="amber_500">#f59e0b</color>
+    <color name="amber_400">#fbbf24</color>
+    <color name="amber_200">#fde68a</color>
+    
+    <color name="red_500">#ef4444</color>
+    <color name="red_950">#450a0a</color>
+    
+    <color name="emerald_500">#10b981</color>
+    
+    <!-- Restored for compatibility -->
+    <color name="yellow_100">#fef9c3</color>
+    <color name="emerald_300">#6ee7b7</color>
+    <color name="emerald_500_5">#0D10b981</color>
+    <color name="sky_500">#0ea5e9</color>
+    <color name="sky_400">#38bdf8</color>
+    <color name="sky_500_5">#0D0ea5e9</color>
+    <color name="pink_500">#ec4899</color>
+    <color name="pink_300">#f9a8d4</color>
+    <color name="pink_500_5">#0Dec4899</color>
+    <color name="orange_500">#f97316</color>
+    <color name="orange_400">#fb923c</color>
+    <color name="orange_500_5">#0Df97316</color>
+    <color name="amber_500_10">#1Af59e0b</color>
+    <color name="red_400">#f87171</color>
+
+</resources>

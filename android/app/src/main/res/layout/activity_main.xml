@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/slate_950"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_main_with_border">
+
+    <!-- Header: Title + About -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingTop="10dp"
+        android:paddingBottom="4dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="6dp">
+
+        <TextView
+            android:id="@+id/appTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="GOLDSMITH SUPER PRO"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#E5C76B"
+            android:fontFamily="serif"
+            android:textAllCaps="true"
+            android:singleLine="true"
+            android:gravity="start|center_vertical"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnAbout"
+            android:layout_width="wrap_content"
+            android:layout_height="26dp"
+            android:background="@drawable/bg_header_button_pill"
+            android:text="About"
+            android:textColor="#2A1E00"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="0dp"
+            android:paddingBottom="0dp"
+            android:contentDescription="About"/>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/premium_gold_primary"
+        android:alpha="1.0"/>
+
+    <!-- Header: Button Bar -->
+    <LinearLayout
+        android:id="@+id/buttonBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp">
+
+        <!-- Level Toggle -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnLevel"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/bg_header_button_pill"
+            android:text="Level1"
+            android:textColor="#2A1E00"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:contentDescription="Switch Level"/>
+
+        <!-- Unit Toggle -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnUnit"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/bg_header_button_pill"
+            android:text="Grams"
+            android:textColor="#2A1E00"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"/>
+
+        <!-- Fractional Precision: Down Arrow -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnFracDown"
+            android:layout_width="24dp"
+            android:layout_height="28dp"
+            android:layout_marginEnd="1dp"
+            android:background="@drawable/bg_header_button_pill"
+            android:text="←"
+            android:textColor="#2A1E00"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"/>
+
+        <!-- Fractional Precision: Current Value -->
+        <TextView
+            android:id="@+id/tvFracValue"
+            android:layout_width="20dp"
+            android:layout_height="28dp"
+            android:gravity="center"
+            android:text="3"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="#E5C76B"
+            android:background="#1A2535"/>
+
+        <!-- Fractional Precision: Up Arrow -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnFracUp"
+            android:layout_width="24dp"
+            android:layout_height="28dp"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/bg_header_button_pill"
+            android:text="→"
+            android:textColor="#2A1E00"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"/>
+
+        <!-- Merchant Mode Toggle -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnMerchant"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_weight="1.2"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/bg_header_button_pill"
+            android:text="Wastage"
+            android:textColor="#2A1E00"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:contentDescription="Toggle Merchant Wastage Mode"/>
+
+        <!-- Help -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnHelp"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/bg_header_button_pill"
+            android:text="Help"
+            android:textColor="#2A1E00"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:contentDescription="@string/btn_help"/>
+
+
+        <!-- Reset -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnReset"
+            android:layout_width="0dp"
+            android:layout_height="28dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_header_button_pill_green"
+            android:text="Reset"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:textAllCaps="true"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:contentDescription="Reset App"/>
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/premium_gold_primary"
+        android:layout_marginTop="0dp"
+        android:layout_marginBottom="4dp"
+        android:alpha="1.0"/>
+
+    <!-- ================================ -->
+    <!-- LEVEL 1: Original 3-row Alloy Mix -->
+    <!-- ================================ -->
+    <GridLayout
+        android:id="@+id/level1Container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.28"
+        android:columnCount="2"
+        android:rowCount="3"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp">
+
+        <!-- Row 1: Base -->
+        <include
+            android:id="@+id/fieldGoldCarat"
+            layout="@layout/item_display_field"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="0.45"
+            android:layout_rowWeight="1"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="2dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="0dp"/>
+            
+        <include
+            android:id="@+id/fieldGoldWeight"
+            layout="@layout/item_display_field"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="0.55"
+            android:layout_rowWeight="1"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="2dp"
+            android:layout_marginStart="-2dp"
+            android:layout_marginEnd="2dp"/>
+
+        <!-- Row 2: Alloy -->
+        <include
+            android:id="@+id/fieldAlloyCarat"
+            layout="@layout/item_display_field"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="0.45"
+            android:layout_rowWeight="1"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="2dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="0dp"/>
+            
+        <include
+            android:id="@+id/fieldAlloyWeight"
+            layout="@layout/item_display_field"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="0.55"
+            android:layout_rowWeight="1"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="2dp"
+            android:layout_marginStart="-2dp"
+            android:layout_marginEnd="2dp"/>
+
+        <!-- Row 3: Goal -->
+        <include
+            android:id="@+id/fieldTargetCarat"
+            layout="@layout/item_display_field"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="0.45"
+            android:layout_rowWeight="1"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="2dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="0dp"/>
+            
+        <include
+            android:id="@+id/fieldTotalWeight"
+            layout="@layout/item_display_field"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="0.55"
+            android:layout_rowWeight="1"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="2dp"
+            android:layout_marginStart="-2dp"
+            android:layout_marginEnd="2dp"/>
+
+    </GridLayout>
+
+    <!-- ================================ -->
+    <!-- LEVEL 2: Multi-Mix (4 rows + result) -->
+    <!-- ================================ -->
+    <LinearLayout
+        android:id="@+id/level2Container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.38"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp">
+
+        <!-- 3 Input Rows -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="3.6"
+            android:columnCount="2"
+            android:rowCount="3">
+
+            <!-- Item 1 -->
+            <include
+                android:id="@+id/fieldMix1Carat"
+                layout="@layout/item_display_field"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="0.45"
+                android:layout_rowWeight="1"
+                android:layout_margin="1dp"/>
+            <include
+                android:id="@+id/fieldMix1Weight"
+                layout="@layout/item_display_field"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="0.55"
+                android:layout_rowWeight="1"
+                android:layout_margin="1dp"/>
+
+            <!-- Item 2 -->
+            <include
+                android:id="@+id/fieldMix2Carat"
+                layout="@layout/item_display_field"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="0.45"
+                android:layout_rowWeight="1"
+                android:layout_margin="1dp"/>
+            <include
+                android:id="@+id/fieldMix2Weight"
+                layout="@layout/item_display_field"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="0.55"
+                android:layout_rowWeight="1"
+                android:layout_margin="1dp"/>
+
+            <!-- Item 3 -->
+            <include
+                android:id="@+id/fieldMix3Carat"
+                layout="@layout/item_display_field"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="0.45"
+                android:layout_rowWeight="1"
+                android:layout_margin="1dp"/>
+            <include
+                android:id="@+id/fieldMix3Weight"
+                layout="@layout/item_display_field"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="0.55"
+                android:layout_rowWeight="1"
+                android:layout_margin="1dp"/>
+        </GridLayout>
+
+        <!-- Result Bar Wrapper for Shimmer -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.2"
+            android:layout_marginTop="2dp"
+            android:background="@drawable/bg_field_premium">
+
+            <!-- Result Bar -->
+            <LinearLayout
+                android:id="@+id/resultBar"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:padding="4dp">
+
+                <!-- Result Purity Section -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="RESULT PURITY"
+                        android:textSize="8sp"
+                        android:textStyle="bold"
+                        android:textColor="#80A0B0"
+                        android:letterSpacing="0.1"
+                        android:textAllCaps="true"/>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+                        
+                        <FrameLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+                            <TextView
+                                android:id="@+id/resultCaratValue"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="0.00"
+                                android:textSize="22sp"
+                                android:textStyle="bold"
+                                android:textColor="#4ADE80"
+                                android:includeFontPadding="false"/>
+                            <LinearLayout
+                                android:id="@+id/resultCaratFlipContainer"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:orientation="horizontal"
+                                android:visibility="gone" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text=" %"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="#C5A059"
+                            android:layout_marginBottom="2dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="match_parent"
+                    android:background="#C5A059"
+                    android:alpha="0.4"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="6dp"/>
+
+                <!-- Total Weight Section -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="TOTAL WEIGHT"
+                        android:textSize="8sp"
+                        android:textStyle="bold"
+                        android:textColor="#80A0B0"
+                        android:letterSpacing="0.1"
+                        android:textAllCaps="true"/>
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+                        
+                        <FrameLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+                            <TextView
+                                android:id="@+id/resultWeightValue"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="0.000"
+                                android:textSize="22sp"
+                                android:textStyle="bold"
+                                android:textColor="#60A5FA"
+                                android:includeFontPadding="false"/>
+                            <LinearLayout
+                                android:id="@+id/resultWeightFlipContainer"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:orientation="horizontal"
+                                android:visibility="gone" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:id="@+id/resultWeightSuffix"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text=" G"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:textColor="#C5A059"
+                            android:layout_marginBottom="2dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Shimmer Overlay for entire L2 Result Bar -->
+            <View
+                android:id="@+id/l2ResultShimmerOverlay"
+                android:layout_width="200dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/shimmer_gradient"
+                android:translationX="-400dp"
+                android:rotation="15"
+                android:alpha="0"
+                android:elevation="10dp" />
+
+        </FrameLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/premium_gold_primary"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:alpha="1.0"/>
+
+    <!-- Karat Buttons Area -->
+    <LinearLayout
+        android:id="@+id/karatContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnK9" style="@style/KaratButton" android:text="9K" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnK14" style="@style/KaratButton" android:text="14K" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnK18" style="@style/KaratButton" android:text="18K" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnK20" style="@style/KaratButton" android:text="20K" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnK22" style="@style/KaratButton" android:text="22K" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnK24" style="@style/KaratButton" android:text="24K" />
+
+    </LinearLayout>
+    
+    <!-- Status Bar Area -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/premium_gold_primary"
+        android:alpha="0.8"/>
+
+    <RelativeLayout
+        android:id="@+id/statusBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:layout_marginTop="0dp"
+        android:layout_marginBottom="0dp">
+        
+        <TextView
+            android:id="@+id/statusIcon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="◊"
+            android:textColor="#FFD700"
+            android:textSize="18sp"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="18dp"
+            android:layout_marginEnd="10dp"
+            android:shadowColor="#80FFD700"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="10"/>
+            
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/statusIcon"
+            android:layout_centerVertical="true"
+            android:text="@string/tip_default_en"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#F5F5F5"
+            android:textAllCaps="true"
+            android:letterSpacing="0.05"
+            android:shadowColor="#40000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="2"/>
+
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/premium_gold_primary"
+        android:alpha="1.0"/>
+
+    <!-- Keypad -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.38"
+        android:columnCount="3"
+        android:rowCount="4"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp">
+
+        <!-- Row 1 -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn1" style="@style/KeypadButton" android:text="1" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn2" style="@style/KeypadButton" android:text="2" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn3" style="@style/KeypadButton" android:text="3" />
+
+        <!-- Row 2 -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn4" style="@style/KeypadButton" android:text="4" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn5" style="@style/KeypadButton" android:text="5" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn6" style="@style/KeypadButton" android:text="6" />
+
+        <!-- Row 3 -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn7" style="@style/KeypadButton" android:text="7" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn8" style="@style/KeypadButton" android:text="8" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn9" style="@style/KeypadButton" android:text="9" />
+
+        <!-- Row 4 -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnDot" style="@style/KeypadButton" android:text="." />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn0" style="@style/KeypadButton" android:text="0" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnDel" 
+            style="@style/KeypadButton" 
+            android:text="⌫" />
+
+    </GridLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

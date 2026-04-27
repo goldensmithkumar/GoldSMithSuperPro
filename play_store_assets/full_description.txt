@@ -1,0 +1,12 @@
+GoldSmith SuperPro is the ultimate precision app specifically tailored for jewelers, goldsmiths, and metal workers to calculate melting, mixing, and purity measurements effortlessly.
+
+Designed with a premium interface and robust mathematical tools, you can manage base metals, targeted karat purity, and complex level-2 multi-mix item calculations on the fly without second-guessing your formulas. 
+
+Key Features:
+• Advanced Alloy Calculations: Quickly compute required fine gold or alloy weight to hit specific target carats without error.
+• Multi-Item Mix (L2 mode): Add up to three different gold items of varying purities and weights to reliably calculate your net result purity and total output weight.
+• Grams & Ounces Support: Seamlessly jump between grams (G) and troy ounces (Oz) at the tap of a button.
+• Fast & Fluid Interface: Type and swipe to clear inputs effortlessly with a premium, distraction-free aesthetic.
+• Unrelenting Precision: Computes up to 3 decimal places for weights ensuring absolute accuracy over your most valuable metals.
+
+Whether you're creating custom wedding bands, casting specialized gold purities, or refining scrap metal, GoldSmith SuperPro accelerates your workflow with uncompromised precision.

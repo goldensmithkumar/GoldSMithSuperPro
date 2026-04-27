@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOLDSMITH SUPER PRO - HTML Test Tool</title>
+    <style>
+        body {
+            background-color: #020617;
+            /* slate 950 */
+            color: #E5C76B;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 480px;
+            background: #0f172a;
+            border: 1px solid #1e293b;
+            border-radius: 20px;
+            padding: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .header {
+            position: relative;
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .title {
+            font-size: 20px;
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+
+        /* Wastage Mode Badge */
+        .wastage-badge {
+            position: absolute;
+            right: 0;
+            top: 0;
+            background: #f59e0b;
+            color: #000;
+            font-size: 10px;
+            font-weight: 900;
+            padding: 4px 8px;
+            border-radius: 12px;
+            letter-spacing: 1px;
+            box-shadow: 0 0 10px rgba(245, 158, 11, 0.5);
+            display: none;
+        }
+
+        .button-bar {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+
+        .pill-button {
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            border: none;
+            background-color: #1e293b;
+            color: #94a3b8;
+            transition: all 0.2s;
+        }
+
+        .pill-button.active {
+            background-color: #f59e0b;
+            color: #1e293b;
+            box-shadow: 0 0 15px rgba(245, 158, 11, 0.4);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            background: #020617;
+            padding: 16px;
+            border-radius: 12px;
+            border: 1px solid #1e293b;
+            transition: opacity 0.3s;
+        }
+
+        label {
+            font-size: 10px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            color: #94a3b8;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        input {
+            background: transparent;
+            border: none;
+            color: #fff;
+            font-size: 24px;
+            font-weight: 900;
+            outline: none;
+            width: 100%;
+        }
+
+        input:focus {
+            color: #f59e0b;
+        }
+
+        input:disabled {
+            color: #64748b;
+            cursor: not-allowed;
+        }
+
+        .result {
+            margin-top: 24px;
+            padding: 16px;
+            background: #1e293b;
+            border-radius: 12px;
+            text-align: center;
+            font-size: 13px;
+            color: #fff;
+            font-weight: bold;
+            border-left: 4px solid transparent;
+        }
+
+        .result.highlight {
+            border-left-color: #f59e0b;
+            background: rgba(245, 158, 11, 0.1);
+            color: #fde68a;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="app-container">
+        <div class="header">
+            <div class="title">GOLDSMITH SUPER PRO</div>
+            <div style="font-size:10px; color:#94a3b8; margin-top:4px;">WEB LOGIC TESTER</div>
+            <div class="wastage-badge" id="wastageBadge">WASTAGE MODE</div>
+        </div>
+
+        <!-- Hiding the manual button since user said it toggles automatically now, but I'll keeping for manual override -->
+        <div class="button-bar">
+            <button class="pill-button">Level1</button>
+            <button class="pill-button">Grams</button>
+            <button id="btnMerchant" class="pill-button" onclick="toggleMerchant()">Merchant OFF</button>
+        </div>
+
+        <div class="grid">
+            <div class="field">
+                <label>Base Carat (%)</label>
+                <input type="number" id="goldCarat" value="99.99">
+            </div>
+            <div class="field">
+                <label>Base Weight (g)</label>
+                <input type="number" id="goldWeight" value="0.000">
+            </div>
+            <div class="field" id="alloyCaratContainer">
+                <label>Alloy Carat (%)</label>
+                <input type="number" id="alloyCarat" value="0.00">
+            </div>
+            <div class="field" id="alloyWeightContainer">
+                <label>Alloy Weight (g)</label>
+                <input type="number" id="alloyWeight" value="0.000">
+            </div>
+            <div class="field">
+                <label>Goal Carat (%)</label>
+                <input type="number" id="targetCarat" value="91.66">
+            </div>
+            <div class="field">
+                <label>Total Weight (g)</label>
+                <input type="number" id="totalWeight" value="10.000">
+            </div>
+        </div>
+
+        <div class="result" id="statusMessage">
+            Standard Alloy Math Mode.
+        </div>
+    </div>
+
+    <script>
+        let isMerchantMode = false;
+        let lastDriveField = 'totalWeight';
+
+        const inputs = ['goldCarat', 'goldWeight', 'alloyCarat', 'alloyWeight', 'targetCarat', 'totalWeight'];
+
+        inputs.forEach(id => {
+            document.getElementById(id).addEventListener('input', (e) => {
+                if (id.includes('Weight')) lastDriveField = id;
+
+                // Auto Toggle Logic Triggered from Goal Carat Input
+                if (id === 'targetCarat') {
+                    let v = parseFloat(document.getElementById('targetCarat').value) || 0;
+                    if (v > 100 && !isMerchantMode) {
+                        toggleMerchant(true); // Auto ON
+                    } else if (v <= 100 && isMerchantMode) {
+                        toggleMerchant(false); // Auto OFF
+                    }
+                }
+
+                calculate(id);
+            });
+        });
+
+        function toggleMerchant(forceState = null) {
+            if (forceState !== null) {
+                isMerchantMode = forceState;
+            } else {
+                isMerchantMode = !isMerchantMode;
+            }
+
+            const btn = document.getElementById('btnMerchant');
+            const statusMsg = document.getElementById('statusMessage');
+            const badge = document.getElementById('wastageBadge');
+
+            const alloyCaratInput = document.getElementById('alloyCarat');
+            const alloyWeightInput = document.getElementById('alloyWeight');
+            const alloyCaratCont = document.getElementById('alloyCaratContainer');
+            const alloyWeightCont = document.getElementById('alloyWeightContainer');
+
+            if (isMerchantMode) {
+                btn.classList.add('active');
+                btn.innerText = 'Merchant ON';
+                statusMsg.classList.add('highlight');
+                badge.style.display = 'block';
+
+                // Inactive
+                alloyCaratInput.disabled = true;
+                alloyWeightInput.disabled = true;
+                alloyCaratCont.style.opacity = '0.3';
+                alloyWeightCont.style.opacity = '0.3';
+            } else {
+                btn.classList.remove('active');
+                btn.innerText = 'Merchant OFF';
+                statusMsg.classList.remove('highlight');
+                badge.style.display = 'none';
+
+                // Active
+                alloyCaratInput.disabled = false;
+                alloyWeightInput.disabled = false;
+                alloyCaratCont.style.opacity = '1';
+                alloyWeightCont.style.opacity = '1';
+
+                // clamp value if they toggled backward manually
+                let tc = parseFloat(document.getElementById('targetCarat').value) || 0;
+                if (tc > 100) {
+                    document.getElementById('targetCarat').value = '100.00';
+                }
+            }
+            calculate('targetCarat');
+        }
+
+        function calculate(activeField) {
+            let gc = parseFloat(document.getElementById('goldCarat').value) || 0;
+            let gw = parseFloat(document.getElementById('goldWeight').value) || 0;
+            let ac = parseFloat(document.getElementById('alloyCarat').value) || 0;
+            let aw = parseFloat(document.getElementById('alloyWeight').value) || 0;
+            let tc = parseFloat(document.getElementById('targetCarat').value) || 0;
+            let tw = parseFloat(document.getElementById('totalWeight').value) || 0;
+
+            // Validations: Up to 200% instead of 500%
+            if (isMerchantMode && tc > 200) {
+                tc = 200;
+                document.getElementById('targetCarat').value = '200.00';
+            }
+
+            const msgDiv = document.getElementById('statusMessage');
+
+            if (isMerchantMode) {
+                // Wastage Math
+                if (gc > 0) {
+                    gw = (tw * tc) / gc;
+                    document.getElementById('goldWeight').value = gw.toFixed(3);
+
+                    aw = 0; // Alloy irrelevant during wastage scaling essentially
+                    document.getElementById('alloyWeight').value = '0.000';
+                    document.getElementById('alloyCarat').value = '0.00';
+
+                    msgDiv.innerText = `Wastage Mode Math: Base Wt = (${tw}g * ${tc}%) / ${gc}% = ${gw.toFixed(3)}g`;
+                }
+            } else {
+                // Standard Alloy Logic
+
+                if (gc >= tc) {
+                    ac = 0;
+                    document.getElementById('alloyCarat').value = '0.00';
+                } else {
+                    if (activeField !== 'alloyCarat' && ac <= tc) {
+                        ac = 99.99;
+                        document.getElementById('alloyCarat').value = '99.99';
+                    }
+                }
+
+                if (lastDriveField === 'totalWeight') {
+                    let den = gc - ac;
+                    if (Math.abs(den) > 0.0001) {
+                        gw = (tw * (tc - ac)) / den;
+                        aw = tw - gw;
+                        document.getElementById('goldWeight').value = Math.max(0, gw).toFixed(3);
+                        document.getElementById('alloyWeight').value = Math.max(0, aw).toFixed(3);
+                    }
+                } else if (lastDriveField === 'goldWeight') {
+                    let aw_new = (gw * (gc - tc)) / (tc - ac);
+                    let tw_new = gw + aw_new;
+                    document.getElementById('alloyWeight').value = Math.max(0, aw_new).toFixed(3);
+                    document.getElementById('totalWeight').value = Math.max(0, tw_new).toFixed(3);
+                } else if (lastDriveField === 'alloyWeight') {
+                    let gw_new = (aw * (tc - ac)) / (gc - tc);
+                    let tw_new = gw_new + aw;
+                    document.getElementById('goldWeight').value = Math.max(0, gw_new).toFixed(3);
+                    document.getElementById('totalWeight').value = Math.max(0, tw_new).toFixed(3);
+                }
+                msgDiv.innerText = 'Standard Alloy Math Mode';
+            }
+        }
+    </script>
+</body>
+
+</html>
